@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset files (keep only vocab.json)
+processed_data/*.txt
+
+# Trained model checkpoints
+*.pth
+
+# Pattern vocab (auto-generated from training data)
+**/pattern_vocab_a8_hybrid.json
+
+# Generated output directories
+batch_test_results*/
+A8_hybrid_decoder*/
+standard_vae_model*/
+vaepass_token_model/
+passgan_output/
+
+# TensorBoard logs
+runs/
+
+# Result / analysis files
+rank/
+*.csv
+
+# draw folder
+draw/
+
+# Project meta
+CLAUDE.md
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
